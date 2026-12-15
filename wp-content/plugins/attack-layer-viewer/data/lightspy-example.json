@@ -1,0 +1,30 @@
+{
+  "description": "Defensive view of enterprise techniques associated with LightSpy.",
+  "name": "LightSpy (S1185)",
+  "domain": "enterprise-attack",
+  "versions": {
+    "layer": "4.5",
+    "navigator": "5.3.2"
+  },
+  "techniques": [
+    {"techniqueID": "T1071", "comment": "Application Layer Protocol", "score": 1, "showSubtechniques": true},
+    {"techniqueID": "T1071.001", "comment": "LightSpy C2 communication is performed over WebSockets.", "score": 1, "showSubtechniques": true},
+    {"techniqueID": "T1123", "comment": "Audio capture and management may be performed with Apple's AVFoundation framework.", "score": 1, "showSubtechniques": false},
+    {"techniqueID": "T1217", "comment": "Browser and Wi-Fi connection information discovery.", "score": 1, "showSubtechniques": false},
+    {"techniqueID": "T1555", "comment": "Credentials from password stores", "score": 1, "showSubtechniques": true},
+    {"techniqueID": "T1555.001", "comment": "In-memory macOS keychain queries.", "score": 1, "showSubtechniques": true},
+    {"techniqueID": "T1480", "comment": "Execution guardrails check for a process identification file.", "score": 1, "showSubtechniques": false},
+    {"techniqueID": "T1041", "comment": "Data may be exfiltrated through C2 channels in obfuscated JSON blobs.", "score": 1, "showSubtechniques": false},
+    {"techniqueID": "T1083", "comment": "File and directory discovery through Apple file APIs.", "score": 1, "showSubtechniques": false},
+    {"techniqueID": "T1105", "comment": "Download of plugin modules compiled as dynamic libraries.", "score": 1, "showSubtechniques": false},
+    {"techniqueID": "T1046", "comment": "Network and nearby Wi-Fi service information collection.", "score": 1, "showSubtechniques": false},
+    {"techniqueID": "T1027", "comment": "Obfuscated configuration and plugin files.", "score": 1, "showSubtechniques": true},
+    {"techniqueID": "T1027.001", "comment": "Configuration data appended to the end of the executable binary.", "score": 1, "showSubtechniques": true},
+    {"techniqueID": "T1027.013", "comment": "C2 configuration encryption and rolling encoding for modules.", "score": 1, "showSubtechniques": true},
+    {"techniqueID": "T1057", "comment": "Process discovery through macOS workspace APIs.", "score": 1, "showSubtechniques": false},
+    {"techniqueID": "T1113", "comment": "Camera and screen capture through AVFoundation APIs.", "score": 1, "showSubtechniques": false},
+    {"techniqueID": "T1129", "comment": "Dynamic loading of executable modules and libraries.", "score": 1, "showSubtechniques": false},
+    {"techniqueID": "T1518", "comment": "Enumeration of installed applications and bundle metadata.", "score": 1, "showSubtechniques": false},
+    {"techniqueID": "T1082", "comment": "Collection of system information such as CPU, battery, memory, and screen size.", "score": 1, "showSubtechniques": false}
+  ]
+}
